@@ -26,6 +26,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-
 #gate h1{font:400 32px/1.1 "DM Serif Display",Georgia,serif;margin:0 0 8px}
 #gate p{margin:0 0 18px;color:#d3dee6;font-size:15px}
 #gate input{width:100%;font:600 22px Inter,system-ui,sans-serif;text-align:center;letter-spacing:6px;padding:12px;border-radius:12px;border:2px solid #2f5a6e;background:#0f2531;color:#fff}
+#gate input{-webkit-text-security:disc}
 #gate input:focus{outline:3px solid #e9c46a;outline-offset:2px}
 #gate button{margin-top:12px;width:100%;min-height:48px;border:0;border-radius:12px;background:#c8373d;color:#fff;font:600 17px Inter,system-ui,sans-serif;cursor:pointer}
 #gate .err{color:#ffb4b4;font-size:14px;min-height:20px;margin:10px 0 0}
@@ -34,7 +35,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-
   <form id="gf" autocomplete="off">
     <h1 id="gt">Noël 2026 à Sarlabot</h1>
     <p>Entre le code familial pour accéder à la page.</p>
-    <input id="gc" type="password" inputmode="numeric" aria-label="Code familial" autofocus>
+    <input id="gc" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Code familial">
     <button type="submit">Entrer</button>
     <p class="err" id="ge" aria-live="polite"></p>
   </form>
@@ -162,7 +163,7 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
   if(ok)g.classList.add('ok');
   document.getElementById('gf').addEventListener('submit',ev=>{ev.preventDefault();
     const c=document.getElementById('gc');
-    if(c.value.trim()==='2018'){g.classList.add('ok');try{localStorage.setItem(K,'1')}catch(e){}}
+    if(c.value.replace(/\D/g,'')==='2018'){g.classList.add('ok');try{localStorage.setItem(K,'1')}catch(e){}}
     else{document.getElementById('ge').textContent='Code incorrect, réessaie.';c.value='';c.focus();}
   });
   document.getElementById('gc').addEventListener('input',()=>{document.getElementById('ge').textContent=''});
