@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Noël 2026 Sarlabot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{display:flex;flex-direction:column;height:100dvh;background:#f7f6f2;font:16px/1.4 Inter,system-ui,sans-serif}
+.bar{flex:none;display:flex;align-items:center;gap:10px;background:#14303f;color:#fff;padding:8px max(3vw,10px);padding-top:max(8px,env(safe-area-inset-top))}
+.bar a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px}
+.home{background:#c8373d}
+.home:focus-visible,.ext:focus-visible{outline:3px solid #e9c46a;outline-offset:2px}
+.bar h1{flex:1;margin:0;font:400 clamp(18px,4.5vw,22px)/1.1 "DM Serif Display",Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ext{border:1px solid #2f5a6e;font-weight:400!important;font-size:13px!important;color:#d3dee6!important}
+iframe{flex:1;width:100%;border:0;display:block;background:#fff}
+</style>
+</head>
+<body>
+<nav class="bar">
+  <a class="home" href="./">‹ Accueil</a>
+  <h1 id="t">Noël 2026</h1>
+  <a class="ext" id="x" href="./" target="_blank" rel="noopener">Ouvrir ↗</a>
+</nav>
+<iframe id="f" title="Vue Airtable" loading="eager" allow="fullscreen"></iframe>
+<script>
+{
+  let ok=false;try{ok=localStorage.getItem('noel2026-acces')==='1'}catch(e){}
+  const A='appwiKMjdc0xXEx6p/';
+  const V={
+    planning:['Planning des repas','shrVZeouIxaJ4YBy4'],
+    qui:['Qui prépare quoi','shrQhT6QNb0efm9Wp'],
+    taches:['Tâches','shr1HbMYut2KS4HSv'],
+    menus:['Menus','shrNxAzxQIYCrL9NL'],
+    courses:['Liste de courses','shrd1K36T36Y1BwAM'],
+    responsable:['Je suis responsable','shrm3f9mch2FsVyOw?prefill_R%C3%B4le=Responsable&hide_R%C3%B4le=true'],
+    aide:["J'aide sur un repas",'shrLa7F1706L6ItJ0?prefill_R%C3%B4le=Aide&hide_R%C3%B4le=true'],
+    menu:['Je propose un menu','shrj7HlYZOSIFE02r']
+  };
+  const v=V[new URLSearchParams(location.search).get('v')];
+  if(!ok||!v){location.replace('./');}
+  else{
+    document.title=v[0]+' · Noël 2026';
+    document.getElementById('t').textContent=v[0];
+    document.getElementById('x').href='https://airtable.com/'+A+v[1];
+    document.getElementById('f').src='https://airtable.com/embed/'+A+v[1];
+  }
+}
+</script>
+</body>
+</html>
