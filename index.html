@@ -111,6 +111,11 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
 .admin{margin-top:36px;padding-top:18px;border-top:1px dashed var(--line)}
 .admin h3{font:600 14px/1.3 Inter,system-ui,sans-serif;margin:0 0 8px;color:var(--muted)}
 .admin .btn{min-height:52px;background:transparent}
+.aff{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 0}
+.aff th,.aff td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:center}
+.aff th{font-size:12px;font-weight:600;color:var(--muted)}
+.aff th:first-child,.aff td:first-child{text-align:left}
+.aff td.p{color:var(--pine-c);font-weight:600}.aff td.m{color:var(--berry);font-weight:600}
 </style>
 <main>
   <h2>Je consulte</h2>
@@ -132,6 +137,22 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
     <div class="plot" id="plot"></div>
     <div class="xl" id="xl"></div>
     <p class="src">Pour chaque jour : midi à gauche, soir à droite. Le 24 au soir et le 25, petits et grands sont additionnés. Effectifs au 06/12/2026.</p>
+  </section>
+
+  <section class="chart" aria-label="Repas pris en charge par foyer">
+    <h2>Qui gère combien de repas</h2>
+    <table class="aff">
+      <thead><tr><th>Foyer</th><th>Cible</th><th>Pris</th><th>Écart</th></tr></thead>
+      <tbody>
+        <tr><td>Florence &amp; Pierre</td><td>4</td><td>5</td><td class="p">+1</td></tr>
+        <tr><td>Mathilde &amp; Nico</td><td>3</td><td>3</td><td>0</td></tr>
+        <tr><td>Charles &amp; Christelle</td><td>3</td><td>3</td><td>0</td></tr>
+        <tr><td>Alice &amp; Quentin</td><td>3</td><td>0</td><td class="m">−3</td></tr>
+        <tr><td>Marie &amp; Nathan</td><td>2</td><td>2</td><td>0</td></tr>
+        <tr><td>Marguerite &amp; Samuel</td><td>1</td><td>0</td><td class="m">−1</td></tr>
+      </tbody>
+    </table>
+    <p class="src">16 repas à répartir (hors repas Petits), cible au prorata des repas où chaque foyer est sur place. Restent sans responsable : sam. 26 midi, mar. 29 soir, mer. 30 midi, et les repas Petits du 24 soir et du 25 soir. État au 06/12/2026.</p>
   </section>
 
   <h2>Je participe</h2>
