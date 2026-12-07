@@ -30,10 +30,12 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-
 #gate input:focus{outline:3px solid #e9c46a;outline-offset:2px}
 #gate button{margin-top:12px;width:100%;min-height:48px;border:0;border-radius:12px;background:#c8373d;color:#fff;font:600 17px Inter,system-ui,sans-serif;cursor:pointer}
 #gate .err{color:#ffb4b4;font-size:14px;min-height:20px;margin:10px 0 0}
+#gate .nojs{margin:0 0 16px;padding:10px 12px;border-radius:10px;background:#c8373d;color:#fff;font-size:14px}
 </style>
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
   <form id="gf" autocomplete="off">
     <h1 id="gt">Noël 2026 à Sarlabot</h1>
+    <noscript><p class="nojs">Cette page a besoin de JavaScript : autorise les scripts pour ce site ou désactive ton bloqueur, puis recharge la page.</p></noscript>
     <p>Entre le code familial pour accéder à la page.</p>
     <input id="gc" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Code familial">
     <button type="submit">Entrer</button>
