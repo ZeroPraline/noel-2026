@@ -136,7 +136,7 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
     <div class="legend"><span><i style="background:var(--pine-c)"></i>Adultes</span><span><i style="background:var(--berry)"></i>Enfants</span></div>
     <div class="plot" id="plot"></div>
     <div class="xl" id="xl"></div>
-    <p class="src">Pour chaque jour : midi à gauche, soir à droite. Le 24 au soir et le 25, petits et grands sont additionnés. Effectifs au 06/12/2026.</p>
+    <p class="src">Pour chaque jour : midi à gauche, soir à droite. Le 24 au soir et le 25, petits et grands sont additionnés. Effectifs au 07/12/2026.</p>
   </section>
 
   <section class="chart" aria-label="Repas pris en charge par foyer">
@@ -152,7 +152,7 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
         <tr><td>Marguerite &amp; Samuel</td><td>1</td><td>0</td><td class="m">−1</td></tr>
       </tbody>
     </table>
-    <p class="src">15 repas à répartir (hors repas Petits et hors dîner du 30/12, qui ne concerne que 2 personnes), cible au prorata des repas où chaque foyer est sur place. Les 15 repas ont un responsable. Restent sans responsable : les repas Petits du 24 soir et du 25 soir. État au 06/12/2026 à 21h.</p>
+    <p class="src">15 repas à répartir (hors repas Petits et hors dîner du 30/12, qui ne concerne que 2 personnes), cible au prorata des repas où chaque foyer est sur place. Les 15 repas ont un responsable. Restent sans responsable : les repas Petits du 24 soir et du 25 soir. État au 07/12/2026.</p>
   </section>
 
   <h2>Je participe</h2>
@@ -193,8 +193,8 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
 <script>
 {
   const days=[
-    ['Mer','23',[5,3],[7,3]],['Jeu','24',[11,7],[11,7]],['Ven','25',[22,7],[13,7]],['Sam','26',[13,7],[11,7]],
-    ['Dim','27',[12,7],[9,7]],['Lun','28',[9,7],[8,7]],['Mar','29',[8,7],[8,7]],['Mer','30',[6,4],[2,0]]
+    ['Mer','23',[5,3],[7,3]],['Jeu','24',[11,7],[11,7]],['Ven','25',[22,7],[13,7]],['Sam','26',[13,7],[10,7]],
+    ['Dim','27',[11,7],[8,7]],['Lun','28',[8,7],[8,7]],['Mar','29',[8,7],[8,7]],['Mer','30',[6,4],[2,0]]
   ];
   const max=30;
   const bar=(v,lbl)=>{const t=v[0]+v[1];const h=x=>(x/max*100)+'%';
