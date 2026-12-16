@@ -113,6 +113,15 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
 .admin{margin-top:36px;padding-top:18px;border-top:1px dashed var(--line)}
 .admin h3{font:600 14px/1.3 Inter,system-ui,sans-serif;margin:0 0 8px;color:var(--muted)}
 .admin .btn{min-height:52px;background:transparent}
+.pres{display:grid;grid-template-columns:minmax(84px,140px) repeat(22,minmax(0,1fr));row-gap:6px;align-items:center;margin-top:6px}
+.pres .ph{grid-column:span 2;text-align:center;font-size:11px;line-height:1.2;color:var(--muted)}
+.pres .pl{font-size:13px;line-height:1.2;padding-right:6px}
+.pres .pl small{display:block;font-size:11px;color:var(--muted)}
+.pres .pc{height:20px;border-left:1px solid var(--line)}
+.pres .pc.on{background:var(--pine-c)}.pres .pc.pt{background:var(--pine-c);opacity:.4}
+@media(max-width:480px){.pres .pd{display:none}}
+.pleg{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 0;font-size:12px;color:var(--muted)}
+.pleg i{display:inline-block;width:11px;height:11px;border-radius:2px;background:var(--pine-c);margin-right:5px;vertical-align:-1px}
 .aff{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 0}
 .aff th,.aff td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:center}
 .aff th{font-size:12px;font-weight:600;color:var(--muted)}
@@ -155,6 +164,22 @@ h2{font:400 28px/1.1 "DM Serif Display",Georgia,serif;margin:28px 0 4px}
       </tbody>
     </table>
     <p class="src">15 repas à répartir (hors repas Petits et hors dîner du 30/12, qui ne concerne que 2 personnes), cible au prorata des repas où chaque foyer est sur place. Les 15 repas ont un responsable. Restent sans responsable : les repas Petits du 24 soir et du 25 soir. État au 07/12/2026.</p>
+  </section>
+
+  <section class="chart" aria-label="Présences par foyer du 21 au 31 décembre">
+    <h2>Qui est là quand</h2>
+    <div class="pres">
+      <div></div><div class="ph"><span class="pd">Lun<br></span>21</div><div class="ph"><span class="pd">Mar<br></span>22</div><div class="ph"><span class="pd">Mer<br></span>23</div><div class="ph"><span class="pd">Jeu<br></span>24</div><div class="ph"><span class="pd">Ven<br></span>25</div><div class="ph"><span class="pd">Sam<br></span>26</div><div class="ph"><span class="pd">Dim<br></span>27</div><div class="ph"><span class="pd">Lun<br></span>28</div><div class="ph"><span class="pd">Mar<br></span>29</div><div class="ph"><span class="pd">Mer<br></span>30</div><div class="ph"><span class="pd">Jeu<br></span>31</div>
+      <div class="pl">Florence &amp; Pierre<small>2 adultes</small></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc pt"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc"></div><div class="pc"></div>
+      <div class="pl">Bonne-Maman d'Ambleny<small>1 adulte</small></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div>
+      <div class="pl">Mathilde &amp; Nico<small>2 adultes, 3 enfants</small></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div>
+      <div class="pl">Charles &amp; Christelle<small>2 adultes, 2 enfants</small></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div>
+      <div class="pl">Alice &amp; Quentin<small>2 adultes, 2 enfants</small></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div>
+      <div class="pl">Marie &amp; Nathan<small>2 adultes</small></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div>
+      <div class="pl">Marguerite &amp; Samuel<small>2 adultes</small></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc on"></div><div class="pc on"></div><div class="pc on"></div><div class="pc pt"></div><div class="pc pt"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div><div class="pc"></div>
+    </div>
+    <p class="pleg"><span><i></i>Présent</span><span><i style="opacity:.4"></i>Présence partielle (26 soir : Pierre absent ; 26 soir et 27 midi : Samuel parti)</span></p>
+    <p class="src">Chaque jour : midi à gauche, soir à droite. Invités du 25 non représentés. État au 17/12/2026.</p>
   </section>
 
   <h2>Je participe</h2>
